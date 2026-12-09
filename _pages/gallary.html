@@ -14,6 +14,8 @@ captions: {}
 
 {% assign photo_files = site.static_files | where_exp: "file", "file.path contains '/images/photos/'" | sort: "path" %}
 {% assign photo_extensions = ".jpg,.jpeg,.png,.webp" | split: "," %}
+{% assign gallery_sections = site.data.gallery.sections %}
+{% assign assigned_paths = "" | split: "," %}
 {% assign photo_count = 0 %}
 {% for photo in photo_files %}
   {% assign extension = photo.extname | downcase %}
@@ -22,30 +24,65 @@ captions: {}
   {% endif %}
 {% endfor %}
 
-{% if photo_count > 0 %}
-<div class="photo-gallery" style="--gallery-columns: {{ page.columns | default: 3 | plus: 0 | at_least: 1 | at_most: 6 }};">
-  {% for photo in photo_files %}
-    {% assign extension = photo.extname | downcase %}
-    {% if photo_extensions contains extension %}
-      {% assign caption = page.captions[photo.path] %}
-      {% assign photo_label = photo.name | replace: "-", " " | replace: "_", " " %}
-      <figure class="photo-gallery__item">
-        <a href="{{ photo.path | relative_url | escape }}" target="_blank" rel="noopener">
-          <img src="{{ photo.path | relative_url | escape }}" alt="{{ caption | default: photo_label | escape }}" loading="lazy" decoding="async">
-        </a>
-        {% if caption and caption != "" %}
-          <figcaption>{{ caption | escape }}</figcaption>
-        {% endif %}
-      </figure>
+{% for section in gallery_sections %}
+  {% assign section_paths = section.photos | map: "image" %}
+  {% assign assigned_paths = assigned_paths | concat: section_paths %}
+  {% assign section_photo_count = 0 %}
+  {% for item in section.photos %}
+    {% assign image_file = photo_files | where: "path", item.image | first %}
+    {% assign extension = image_file.extname | downcase %}
+    {% if image_file and photo_extensions contains extension %}
+      {% assign section_photo_count = section_photo_count | plus: 1 %}
     {% endif %}
   {% endfor %}
-</div>
-{% else %}
-<p class="photo-gallery__empty">Photos coming soon.</p>
+
+  {% if section_photo_count > 0 %}
+  <section class="photo-section" aria-labelledby="photo-section-{{ forloop.index }}">
+    <h2 class="photo-section__title" id="photo-section-{{ forloop.index }}">{{ section.title | escape }}</h2>
+    {% if section.description and section.description != "" %}
+      <div class="photo-section__description">{{ section.description | markdownify }}</div>
+    {% endif %}
+    <div class="photo-gallery" style="--gallery-columns: {{ section.columns | default: page.columns | default: 3 | plus: 0 | at_least: 1 | at_most: 6 }};">
+      {% for item in section.photos %}
+        {% assign image_file = photo_files | where: "path", item.image | first %}
+        {% assign extension = image_file.extname | downcase %}
+        {% if image_file and photo_extensions contains extension %}
+          {% include photo-card.html photo=image_file caption=item.caption alt=item.alt %}
+        {% endif %}
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+{% endfor %}
+
+{% assign remaining_count = 0 %}
+{% for photo in photo_files %}
+  {% assign extension = photo.extname | downcase %}
+  {% if photo_extensions contains extension %}
+    {% unless assigned_paths contains photo.path %}
+      {% assign remaining_count = remaining_count | plus: 1 %}
+    {% endunless %}
+  {% endif %}
+{% endfor %}
+
+{% if remaining_count > 0 %}
+<section class="photo-section">
+  {% if gallery_sections.size > 0 %}
+    <h2 class="photo-section__title">More photographs</h2>
+  {% endif %}
+  <div class="photo-gallery" style="--gallery-columns: {{ page.columns | default: 3 | plus: 0 | at_least: 1 | at_most: 6 }};">
+    {% for photo in photo_files %}
+      {% assign extension = photo.extname | downcase %}
+      {% if photo_extensions contains extension %}
+        {% unless assigned_paths contains photo.path %}
+          {% include photo-card.html photo=photo %}
+        {% endunless %}
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>
 {% endif %}
 
-<div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:12px;">
-  <img src="/images/photos/NJU1.jpg" alt="照片1" style="width:100%; height:auto;">
-  <img src="/images/photos/NJU2.jpg" alt="照片2" style="width:100%; height:auto;">
-  <img src="/images/photos/NJU3.jpg" alt="照片3" style="width:100%; height:auto;">
-</div>
+{% if photo_count == 0 %}
+<p class="photo-gallery__empty">Photos coming soon.</p>
+{% endif %}

@@ -1,0 +1,10 @@
+{% assign card_caption = include.caption | default: page.captions[include.photo.path] %}
+{% assign card_label = include.alt | default: card_caption | default: include.photo.name %}
+<figure class="photo-gallery__item">
+  <a href="{{ include.photo.path | relative_url | escape }}" target="_blank" rel="noopener">
+    <img src="{{ include.photo.path | relative_url | escape }}" alt="{{ card_label | escape }}" loading="lazy" decoding="async">
+  </a>
+  {% if card_caption and card_caption != "" %}
+    <figcaption>{{ card_caption | escape }}</figcaption>
+  {% endif %}
+</figure>

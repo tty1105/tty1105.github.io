@@ -1,0 +1,30 @@
+# Gallery 分节配置：标题、说明、小节顺序、照片顺序和 caption 都在这里编辑。
+# image 必须与 images/photos/ 中的文件路径完全一致，注意大小写。
+# description 支持 Markdown；caption 是显示在每张照片下方的文字。
+# columns 控制该小节在电脑端每行显示几张；手机端仍为每行 1 张。
+# 可复制整个 "- title: ..." 区块添加新小节。
+# 新上传、尚未列入任何小节的照片会自动显示在 More photographs 中。
+
+sections:
+  - title: "NJU"
+    description: "" # 在引号内填写这个小节的说明，也可用 | 换行填写长段落。
+    columns: 3
+    photos:
+      - image: "/images/photos/NJU1.jpg"
+        caption: "NJU1"
+      - image: "/images/photos/NJU2.jpg"
+        caption: "NJU2"
+      - image: "/images/photos/NJU3.jpg"
+        caption: "NJU3"
+      - image: "/images/photos/NJU4.jpg"
+        caption: "NJU4"
+      - image: "/images/photos/NJU5.jpg"
+        caption: "NJU5"
+      - image: "/images/photos/NJU6.jpg"
+        caption: "NJU6"
+      - image: "/images/photos/NJU7.JPG"
+        caption: "NJU7"
+      - image: "/images/photos/NJU8.jpg"
+        caption: "NJU8"
+      - image: "/images/photos/NJU9.jpg"
+        caption: "NJU9"

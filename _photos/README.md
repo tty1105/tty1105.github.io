@@ -15,16 +15,37 @@
 ```
 
 如有子目录，输出会保留相同目录结构。建议使用简单的英文文件名，避免空格。
-Gallary 按文件路径排序。可用 01-、02- 等文件名前缀控制顺序。
-编辑 _pages/gallary.html 顶部的 columns 可调整桌面端每行数量。
-如需在图片下方显示文字说明，编辑该文件顶部的 captions，例如：
+## 分小节、小节说明和图片 caption
+
+编辑 _data/gallery.yml 即可管理整个相册。例如：
 
 ```yaml
-captions:
-  "/images/photos/conference-2026.jpg": "2026 年会议合影"
+sections:
+  - title: "校园"
+    description: |
+      这里写校园照片的说明，可写多个句子。
+    columns: 3
+    photos:
+      - image: "/images/photos/NJU1.jpg"
+        caption: "这里填写第一张照片的说明"
+      - image: "/images/photos/NJU2.jpg"
+        caption: "这里填写第二张照片的说明"
+
+  - title: "另一个主题"
+    description: "这里写这个小节自己的说明。"
+    columns: 2
+    photos:
+      - image: "/images/photos/NJU3.jpg"
+        caption: "这里填写这张照片的说明"
 ```
 
-将原有的 captions: {} 替换为上面的内容即可。
+小节和照片都按照配置文件中的顺序显示。description 支持 Markdown 和分段；
+caption 显示在图片下方。image 的路径和大小写必须与生成图片完全一致，
+例如 NJU7.JPG 的扩展名是大写。每个小节的 columns 可单独调整电脑端每行数量。
+新上传、尚未分组的照片会自动出现在 More photographs 小节中；
+给它在配置中添加分组后，就会自动移到指定小节，不会在 More photographs 中重复出现。
+删除图片后，对应的配置项不会继续显示为损坏图片，也可自行删除该配置项。
+
 
 ## 调整水印
 
