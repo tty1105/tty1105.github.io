@@ -10,7 +10,7 @@ columns: 3
 captions: {}
 ---
 
-<p>Photographs by Tianyu Tu.</p>
+<p>Photographs by Tianyu Tu. Most of the photos were taken by by Nikon D750 bought in 2016 which has just celebrated its 10th birthday when I create this gallary page.</p>
 
 {% assign photo_files = site.static_files | where_exp: "file", "file.path contains '/images/photos/'" | sort: "path" %}
 {% assign photo_extensions = ".jpg,.jpeg,.png,.webp" | split: "," %}
@@ -43,3 +43,9 @@ captions: {}
 {% else %}
 <p class="photo-gallery__empty">Photos coming soon.</p>
 {% endif %}
+
+<div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:12px;">
+  <img src="/images/photos/NJU1.jpg" alt="照片1" style="width:100%; height:auto;">
+  <img src="/images/photos/NJU2.jpg" alt="照片2" style="width:100%; height:auto;">
+  <img src="/images/photos/NJU3.jpg" alt="照片3" style="width:100%; height:auto;">
+</div>
