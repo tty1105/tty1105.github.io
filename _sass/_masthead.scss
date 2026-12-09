@@ -3,6 +3,13 @@
    ========================================================================== */
 
 .masthead {
+  // Keep the top navigation at its original responsive font sizes.
+  font-size: 16px;
+
+  @include breakpoint($medium) {
+    font-size: 18px;
+  }
+
   position: relative;
   border-bottom: 1px solid $border-color;
   -webkit-animation: intro 0.3s both;
