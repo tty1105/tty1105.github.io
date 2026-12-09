@@ -122,6 +122,8 @@ include:
   - _pages
   - files
 exclude:
+  - _photos
+  - scripts
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

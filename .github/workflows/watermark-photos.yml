@@ -1,0 +1,74 @@
+name: Watermark photos
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - "_photos/**"
+      - "images/photos/**"
+      - "scripts/watermark_photos.py"
+      - "scripts/requirements-watermark.txt"
+      - "scripts/tests/test_watermark_photos.py"
+      - ".github/workflows/watermark-photos.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: watermark-photos
+  cancel-in-progress: false
+
+jobs:
+  watermark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out the latest website sources
+        uses: actions/checkout@v7
+        with:
+          ref: master
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scripts/requirements-watermark.txt
+
+      - name: Install image tools
+        run: python -m pip install -r scripts/requirements-watermark.txt
+
+      - name: Generate and save watermarked copies
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            # Work on the current branch tip; never force-push over new edits.
+            git fetch origin master
+            git reset --hard origin/master
+            python -m unittest discover -s scripts/tests -v
+            python scripts/watermark_photos.py
+            git add -- images/photos
+            if git diff --cached --quiet; then
+              echo "Watermarked photos are already up to date."
+              exit 0
+            fi
+            git commit -m "Update watermarked photo copies"
+            if git push origin HEAD:master; then
+              exit 0
+            fi
+          done
+          echo "::error::Could not save photos after three attempts."
+          exit 1
+
+      - name: Publish the updated photos with GitHub Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # A GITHUB_TOKEN push does not trigger the branch-based Pages build.
+          # Request it explicitly, including on reruns after an earlier failure.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
