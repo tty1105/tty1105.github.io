@@ -6,25 +6,25 @@
 # 新上传、尚未列入任何小节的照片会自动显示在 More photographs 中。
 
 sections:
-  - title: "NJU"
-    description: "" # 在引号内填写这个小节的说明，也可用 | 换行填写长段落。
+  - title: "Nanjing University"
+    description: "When I entered NJU in 2018, I dreamed of taking photos of starstrails for every building in the campus. This turned out to be difficult because not all the buildings are so impressive that worth my time and efforts. Since it is always rainy during summer time in Nanjing, most of the photos were taken during the freezing and wet winter. Though, I still took a lot of photos for s0me landmark buildings and I like some of them very much." # 在引号内填写这个小节的说明，也可用 | 换行填写长段落。
     columns: 3
     photos:
       - image: "/images/photos/NJU1.jpg"
-        caption: "NJU1"
+        caption: "The northern buiding of NJU Gulou campus, which is the landmark of NJU built in 1919. Behind it, on the right-hand side is the Zifeng Tower, the tallest building in Nanjing."
       - image: "/images/photos/NJU2.jpg"
-        caption: "NJU2"
+        caption: "The giant library of NJU Xianlin campus."
       - image: "/images/photos/NJU3.jpg"
-        caption: "NJU3"
+        caption: "The Kuang Yaming Honors School of NJU where I obtained my bachelor's degree."
       - image: "/images/photos/NJU4.jpg"
-        caption: "NJU4"
+        caption: "The observatory within the Xianlin campus. The figure in the foreground is me :-)"
       - image: "/images/photos/NJU5.jpg"
-        caption: "NJU5"
+        caption: "Still the observatory by on a different anagle of view."
       - image: "/images/photos/NJU6.jpg"
-        caption: "NJU6"
+        caption: "Moonrise behind the observatory. This was taken from the small hill outside the west gate of the Xianlin campus."
       - image: "/images/photos/NJU7.JPG"
-        caption: "NJU7"
+        caption: "The stadium in the Xianlin campus, with a meteor likely originating from the Geminids."
       - image: "/images/photos/NJU8.jpg"
-        caption: "NJU8"
+        caption: "Ding in front of the library. Similar Ding have been placed in several other universities in Nanjing, suggesting their same origin."
       - image: "/images/photos/NJU9.jpg"
-        caption: "NJU9"
+        caption: "The international space station passing ahead of the teaching building in the Xianlin Campus."
