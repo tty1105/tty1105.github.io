@@ -6,6 +6,28 @@
 # 新上传、尚未列入任何小节的照片会自动显示在 More photographs 中。
 
 sections:
+
+  - title: "Beijing"
+    description: "My home is in Beijing where I gained my interest in astronomy and photography. Although it was notorious for its smoggy weather during winter in the 2010s, the weather could be very good after cold waves, when the weather is perfect for photography of stars." # 在引号内填写这个小节的说明，也可用 | 换行填写长段落。
+    columns: 3
+    photos:
+      - image: "/images/photos/BJ1.jpg"
+        caption: "The Hall Gate of the Forbidden City, which was build exactly facing north."
+      - image: "/images/photos/BJ2.jpg"
+        caption: "The corner tower of the Forbidden City."
+      - image: "/images/photos/BJ3.jpg"
+        caption: "The Jinshanling Great Wall located at the northeastern boundary of Beijing."
+      - image: "/images/photos/BJ4.jpg"
+        caption: "The Perseids at the Dazhuangke Great Wall."
+      - image: "/images/photos/BJ5.jpg"
+        caption: "Viewing the comet C/2020 F3 NEOWISE from a Fortress at the Dazhuangke Great Wall."
+      - image: "/images/photos/BJ6.JPG"
+        caption: "Still the the comet C/2020 F3 NEOWISE."
+      - image: "/images/photos/BJ7.JPG"
+        caption: "The milky Way behind a few radio telescopes at Bulaotun, which are used for deep-space tracking and control."
+      - image: "/images/photos/BJ8.jpg"
+        caption: "Still the Bulaotun radio telescopes, with the largest one targetting the moon."
+        
   - title: "Nanjing University"
     description: "When I entered NJU in 2018, I dreamed of taking photos of starstrails for every building in the campus. This turned out to be difficult because not all the buildings are so impressive that worth my time and efforts. Since it is always rainy during summer time in Nanjing, most of the photos were taken during the freezing and wet winter. Though, I still took a lot of photos for some landmark buildings and I like some of them very much." # 在引号内填写这个小节的说明，也可用 | 换行填写长段落。
     columns: 3
@@ -29,24 +51,20 @@ sections:
       - image: "/images/photos/NJU9.jpg"
         caption: "The international space station passing ahead of the teaching building in the Xianlin Campus."
 
-  - title: "Beijing"
-    description: "My home is in Beijing where I gained my interest in astronomy and photography. Although it was notorious for its smoggy weather during winter in the 2010s, the weather could be very good after cold waves, when the weather is perfect for photography of stars." # 在引号内填写这个小节的说明，也可用 | 换行填写长段落。
+  - title: "Starry skys in other cities"
+    description: "Sometimes I had the opportunity to take pictures of the starry night during my trip in other cities. The Milky Way could be fantastic." # 在引号内填写这个小节的说明，也可用 | 换行填写长段落。
     columns: 3
     photos:
-      - image: "/images/photos/BJ1.jpg"
-        caption: "The Hall Gate of the Forbidden City, which was build exactly facing north."
-      - image: "/images/photos/BJ2.jpg"
-        caption: "The corner tower of the Forbidden City."
-      - image: "/images/photos/BJ3.jpg"
-        caption: "The Jinshanling Great Wall located at the northeastern boundary of Beijing."
-      - image: "/images/photos/BJ4.jpg"
-        caption: "The Perseids at the Dazhuangke Great Wall."
-      - image: "/images/photos/BJ5.jpg"
-        caption: "Viewing the comet C/2020 F3 NEOWISE from a Fortress at the Dazhuangke Great Wall."
-      - image: "/images/photos/BJ6.JPG"
-        caption: "Still the the comet C/2020 F3 NEOWISE."
-      - image: "/images/photos/BJ7.JPG"
-        caption: "The milky Way behind a few radio telescopes at Bulaotun, which are used for deep-space tracking and control."
-      - image: "/images/photos/BJ8.jpg"
-        caption: "Still the Bulaotun radio telescopes, with the largest one targetting the moon."
+      - image: "/images/photos/star1.jpg"
+        caption: "The Milky Way I took in the Xinduqiao town in the western Sichuan province."
+      - image: "/images/photos/star2.jpg"
+        caption: "The Milky Way in the Tengger Desert in the Ningxia Hui Autonomous Region where I attended the National Astronomy Association Development Forum (well, just for fun) in 2019."
+      - image: "/images/photos/star3.jpg"
+        caption: "The Milky Way in the mountains around FAST. This was taken when I attended a training session of FAST in 2022."
+      - image: "/images/photos/star4.jpg"
+        caption: "The Milky Way behind a snow mountain in Shangri-La, Yunnan Province."
+      - image: "/images/photos/star5.jpg"
+        caption: "This is the first time I managed to take a good photo of Canopus (alpha Carina) which is very very low for people from northern China."
+
+  
 
