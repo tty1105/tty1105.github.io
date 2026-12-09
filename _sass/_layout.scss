@@ -1,0 +1,11 @@
+/* Keep the header, content, and footer aligned with narrower outer margins. */
+#main,
+.masthead__inner-wrap,
+.page__footer footer {
+  width: 100%;
+  max-width: 1600px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(12px, 2vw, 32px);
+  padding-right: clamp(12px, 2vw, 32px);
+}
