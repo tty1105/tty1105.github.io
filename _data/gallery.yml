@@ -28,3 +28,25 @@ sections:
         caption: "Ding in front of the library. Similar Ding have been placed in several other universities in Nanjing, suggesting their same origin."
       - image: "/images/photos/NJU9.jpg"
         caption: "The international space station passing ahead of the teaching building in the Xianlin Campus."
+
+  - title: "Beijing"
+    description: "My home is in Beijing where I gained my interest in astronomy and photography. Although it was notorious for its smoggy weather during winter in the 2010s, the weather could be very good after cold waves, when the weather is perfect for photography of stars." # 在引号内填写这个小节的说明，也可用 | 换行填写长段落。
+    columns: 3
+    photos:
+      - image: "/images/photos/BJ1.jpg"
+        caption: "The Hall Gate of the Forbidden City, which was build exactly facing north."
+      - image: "/images/photos/BJ2.jpg"
+        caption: "The corner tower of the Forbidden City."
+      - image: "/images/photos/BJ3.jpg"
+        caption: "The Jinshanling Great Wall located at the northeastern boundary of Beijing."
+      - image: "/images/photos/BJ4.jpg"
+        caption: "The Perseids at the Dazhuangke Great Wall."
+      - image: "/images/photos/BJ5.jpg"
+        caption: "Viewing the comet C/2020 F3 NEOWISE from a Fortress at the Dazhuangke Great Wall."
+      - image: "/images/photos/BJ6.jpg"
+        caption: "Still the the comet C/2020 F3 NEOWISE."
+      - image: "/images/photos/BJ7.JPG"
+        caption: "The milky Way behind a few radio telescopes at Bulaotun, which are used for deep-space tracking and control."
+      - image: "/images/photos/BJ8.jpg"
+        caption: "Still the Bulaotun radio telescopes, with the largest one targetting the moon."
+
