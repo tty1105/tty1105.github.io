@@ -52,66 +52,30 @@ Conference contribution
 ======
 <!-- Edit the entries below directly. Copy one entry to add a new conference contribution. -->
 
-* **Shock and Cosmic Ray Chemistry in Supernova Remnant W28**
-
-  July 11, 2023
-
-  Talk at Supernova Remnant and Interstellar Medium 2023 (超新星遗迹与星际介质2023), Suzhou, Jiangsu Province, China
-
-  The slides of the talk can be found [here](https://tty1105.github.io/files/2023-07-SNRandISM-talk.pptx).
-  For more information of the conference, please visit [here](https://astronomy.nju.edu.cn/njdx/front/expand/registration/view.do?iid=85).
-
-* **Shock and Cosmic Ray Chemistry in Supernova Remnant W28**
-
-  July 27, 2023
-
-  Talk at The 10th Physics and Chemistry in the Interstellar Medium (星际物理与化学), Shijiazhuang, Hebei Province, China
-
-  The slides of the talk can be found [here](https://tty1105.github.io/files/2023-07-ISM2023-talk.pptx), which is almost identical to that of the previous conference.
-  For more information of the conference, please visit [here](https://ism.zone/ism2023/).
-
-* **A Yebes W band line survey towards Supernova remnant 3C391: Evidence of CR-induced chemistry**
-
-  August 21, 2023
-
-  Talk at Molecular Astrochemistry Workshop (分子天体化学学术研讨会), Urumchi, Xinjiang Uygur Autonomous Region, China
-
-  The slides of the talk can be found [here](https://tty1105.github.io/files/2023-08-astrochem2023-talk.pdf).
-  For more information of the conference, please visit [here](https://astrochemistry2023.casconf.cn/).
-
-* **A Yebes W band line survey towards Supernova remnant 3C391: Evidence of CR-induced chemistry**
-
-  June 13, 2024
-
-  Poster at Supernova Remnantes III: An Odyssey in Space after Stellar death, Chania, Crete, Greece
-
-  The poster can be found [here](https://tty1105.github.io/files/2024-06-poster.pdf).
-  For more information of the conference, please visit [here](https://snr2024.astro.noa.gr/).
-
-* **Chemistry induced by cosmic rays towards supernova remnants W28 and 3C391**
-
-  October 24, 2024
-
-  Talk at Cosmic Rays 3: The salt of the star formation recipe, Florence, Italy
-
-  The slides of the talk can be found [here](https://tty1105.github.io/files/2024-10-talk.pdf).
-  For more information of the conference, please visit [here](https://www.arcetri.inaf.it/cosmicrays3/).
-
-* **Simulation of proton radiolysis of H2O and O2 ices with Nautilus**
-
-  October 23, 2025
-
-  Talk at Astrochemistry: From Quantum to Cosmos, Nijmegen, the Netherlands
-
-  For more information of the conference, please visit [here](https://indico.imapp.ru.nl/event/330/overview).
-
-* **Chemical feedback of supernova remnants: dust Absorption toward SNR W44**
-
-  July 11, 2026
-
-  Talk at Laboratory atomic and molecular astrophysics and molecular astrochemistry (2026年实验室原子分子天体物理暨分子天体化学研讨会), Tianshui, Gansu Province, China
-
-  No official website.
+* **Shock and Cosmic Ray Chemistry in Supernova Remnant W28** (Talk) <br>
+Talk at Supernova Remnant and Interstellar Medium 2023 (超新星遗迹与星际介质2023), Suzhou, Jiangsu Province, China (July 2023)
+* **Shock and Cosmic Ray Chemistry in Supernova Remnant W28** (Talk) <br>
+The 10th Physics and Chemistry in the Interstellar Medium (星际物理与化学), Shijiazhuang, Hebei Province, China (July 2023)
+* **A Yebes W band line survey towards Supernova remnant 3C391: Evidence of CR-induced chemistry** (Talk) <br>
+Molecular Astrochemistry Workshop (分子天体化学学术研讨会), Urumchi, Xinjiang Uygur Autonomous Region, China (August 2023)
+* **A Yebes W band line survey towards Supernova remnant 3C391: Evidence of CR-induced chemistry** (Poster) <br>
+Supernova Remnantes III: An Odyssey in Space after Stellar death, Chania, Crete, Greece (June 2024)
+* **Chemistry induced by cosmic rays towards supernova remnants W28 and 3C391** (Talk) <br>
+Cosmic Rays 3: The salt of the star formation recipe, Florence, Italy (October 2024)
+* **Simulation of proton radiolysis of H2O and O2 ices with Nautilus** (Talk) <br>
+Talk at Astrochemistry: From Quantum to Cosmos, Nijmegen, the Netherlands (October 2025)
+* **Chemical feedback of supernova remnants: dust Absorption toward SNR W44** (Talk) <br>
+Laboratory atomic and molecular astrophysics and molecular astrochemistry (2026年实验室原子分子天体物理暨分子天体化学研讨会), Tianshui, Gansu Province, China (July 2026)
+* **Simulation of proton radiolysis of H2O and O2 ices with the Nautilus code** (Talk) <br>
+  **Poster, Molecular chemistry induced by a J-shock toward supernova remnant W51C** (Poster) <br>
+  **Poster, An ACA map of a molecular cloud interacting with supernova remnant W28** (Poster) <br>
+The 46th COSPAR Scientific Assembly 2026, Florence, Italy (August 2026)
+* **Observation of the physical and chemical feedback of supernova remnants on molecular clouds** (Invited Talk) <br>
+Frontiers and Technology of Radio Astronomy (2026年射电天文前沿与技术研讨会), Delingha, Qinghai Province, China (August 2026)
+* **Chemistry of eight starless cores in G163.82−8.44 of the California molecular cloud** (Poster) <br>
+A Chemistry Journey from Molecular Clouds to Planets, Xiamen, Fujian Province, China (November 2026)
+* **Molecular environment of supernova remnant W28** (Talk) <br>
+Workshop on Potential High-energy Cosmic-Ray Accelerators around the Galactic Center and the Origin of Cosmic Rays, Nanjing, Jiangsu Province, China (December 2026)
 
 Service and leadership
 ======
