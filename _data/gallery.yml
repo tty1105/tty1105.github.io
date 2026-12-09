@@ -7,7 +7,7 @@
 
 sections:
   - title: "Nanjing University"
-    description: "When I entered NJU in 2018, I dreamed of taking photos of starstrails for every building in the campus. This turned out to be difficult because not all the buildings are so impressive that worth my time and efforts. Since it is always rainy during summer time in Nanjing, most of the photos were taken during the freezing and wet winter. Though, I still took a lot of photos for s0me landmark buildings and I like some of them very much." # 在引号内填写这个小节的说明，也可用 | 换行填写长段落。
+    description: "When I entered NJU in 2018, I dreamed of taking photos of starstrails for every building in the campus. This turned out to be difficult because not all the buildings are so impressive that worth my time and efforts. Since it is always rainy during summer time in Nanjing, most of the photos were taken during the freezing and wet winter. Though, I still took a lot of photos for some landmark buildings and I like some of them very much." # 在引号内填写这个小节的说明，也可用 | 换行填写长段落。
     columns: 3
     photos:
       - image: "/images/photos/NJU1.jpg"
