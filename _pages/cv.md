@@ -67,8 +67,8 @@ Talk at Astrochemistry: From Quantum to Cosmos, Nijmegen, the Netherlands (Octob
 * **Chemical feedback of supernova remnants: dust Absorption toward SNR W44** (Talk) <br>
 Laboratory atomic and molecular astrophysics and molecular astrochemistry (2026年实验室原子分子天体物理暨分子天体化学研讨会), Tianshui, Gansu Province, China (July 2026)
 * **Simulation of proton radiolysis of H2O and O2 ices with the Nautilus code** (Talk) <br>
-  **Poster, Molecular chemistry induced by a J-shock toward supernova remnant W51C** (Poster) <br>
-  **Poster, An ACA map of a molecular cloud interacting with supernova remnant W28** (Poster) <br>
+  **Molecular chemistry induced by a J-shock toward supernova remnant W51C** (Poster) <br>
+  **An ACA map of a molecular cloud interacting with supernova remnant W28** (Poster) <br>
 The 46th COSPAR Scientific Assembly 2026, Florence, Italy (August 2026)
 * **Observation of the physical and chemical feedback of supernova remnants on molecular clouds** (Invited Talk) <br>
 Frontiers and Technology of Radio Astronomy (2026年射电天文前沿与技术研讨会), Delingha, Qinghai Province, China (August 2026)
