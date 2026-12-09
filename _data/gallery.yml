@@ -55,7 +55,7 @@ sections:
     description: "Sometimes I had the opportunity to take pictures of the starry night during my trip in other cities. The Milky Way could be fantastic." # 在引号内填写这个小节的说明，也可用 | 换行填写长段落。
     columns: 3
     photos:
-      - image: "/images/photos/star1.jpg"
+      - image: "/images/photos/star1.JPG"
         caption: "The Milky Way I took in the Xinduqiao town in the western Sichuan province."
       - image: "/images/photos/star2.jpg"
         caption: "The Milky Way in the Tengger Desert in the Ningxia Hui Autonomous Region where I attended the National Astronomy Association Development Forum (well, just for fun) in 2019."
