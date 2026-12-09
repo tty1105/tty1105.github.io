@@ -1,0 +1,45 @@
+---
+layout: archive
+title: "Gallary"
+permalink: /gallary/
+author_profile: true
+columns: 3
+# Optional captions, keyed by the full generated image path:
+# captions:
+#   "/images/photos/example.jpg": "A description shown below this photo."
+captions: {}
+---
+
+<p>Photographs by Tianyu Tu.</p>
+
+{% assign photo_files = site.static_files | where_exp: "file", "file.path contains '/images/photos/'" | sort: "path" %}
+{% assign photo_extensions = ".jpg,.jpeg,.png,.webp" | split: "," %}
+{% assign photo_count = 0 %}
+{% for photo in photo_files %}
+  {% assign extension = photo.extname | downcase %}
+  {% if photo_extensions contains extension %}
+    {% assign photo_count = photo_count | plus: 1 %}
+  {% endif %}
+{% endfor %}
+
+{% if photo_count > 0 %}
+<div class="photo-gallery" style="--gallery-columns: {{ page.columns | default: 3 | plus: 0 | at_least: 1 | at_most: 6 }};">
+  {% for photo in photo_files %}
+    {% assign extension = photo.extname | downcase %}
+    {% if photo_extensions contains extension %}
+      {% assign caption = page.captions[photo.path] %}
+      {% assign photo_label = photo.name | replace: "-", " " | replace: "_", " " %}
+      <figure class="photo-gallery__item">
+        <a href="{{ photo.path | relative_url | escape }}" target="_blank" rel="noopener">
+          <img src="{{ photo.path | relative_url | escape }}" alt="{{ caption | default: photo_label | escape }}" loading="lazy" decoding="async">
+        </a>
+        {% if caption and caption != "" %}
+          <figcaption>{{ caption | escape }}</figcaption>
+        {% endif %}
+      </figure>
+    {% endif %}
+  {% endfor %}
+</div>
+{% else %}
+<p class="photo-gallery__empty">Photos coming soon.</p>
+{% endif %}
